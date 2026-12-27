@@ -1,5 +1,6 @@
 
 # Facial Occlusion Dataset
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25691943.svg)](https://doi.org/10.5281/zenodo.25691943)
 
 ## 1. Overview
 
