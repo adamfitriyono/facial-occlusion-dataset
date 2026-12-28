@@ -1,0 +1,12 @@
+path: .
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 4
+
+names:
+  0: mask
+  1: sunglasses
+  2: hat
+  3: helmet

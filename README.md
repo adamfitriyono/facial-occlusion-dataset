@@ -176,6 +176,19 @@ If you use this curated dataset in your research,
 please cite this dataset release and acknowledge
 the original dataset sources.
 
+```bibtex
+@dataset{fitriyono_2026_25691943,
+  author       = {Fitriyono, Adam},
+  title        = {Facial Occlusion Dataset},
+  month        = dec,
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = 1,
+  doi          = {10.5281/zenodo.25691943},
+  url          = {https://doi.org/10.5281/zenodo.25691943},
+}
+```
+
 ## 10. Acknowledgments
 
 We acknowledge the original dataset creators and
